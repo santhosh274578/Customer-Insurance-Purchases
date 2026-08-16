@@ -1,0 +1,6 @@
+Model,Best_CV_F1,Best_Params
+Logistic Regression,0.7582963036108094,{'model__C': 1}
+KNN,0.8767630745039383,"{'model__n_neighbors': 7, 'model__weights': 'uniform'}"
+SVM,0.8952351421188631,"{'model__C': 1, 'model__gamma': 1}"
+Decision Tree,0.891937783705871,"{'max_depth': 2, 'min_samples_split': 2}"
+Random Forest,0.8960080889787664,"{'max_depth': 3, 'min_samples_split': 2, 'n_estimators': 300}"

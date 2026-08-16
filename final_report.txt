@@ -1,0 +1,26 @@
+CUSTOMER INSURANCE ML REPORT
+============================================================
+Dataset shape: (400, 3)
+Selected model: KNN
+
+Model comparison:
+              Model  Accuracy  Precision   Recall  F1_Score
+                KNN      0.92   0.888889 0.888889  0.888889
+                SVM      0.92   0.888889 0.888889  0.888889
+      Random Forest      0.90   0.842105 0.888889  0.864865
+      Decision Tree      0.89   0.820513 0.888889  0.853333
+Logistic Regression      0.84   0.857143 0.666667  0.750000
+
+Scenario predictions:
+Scenario  Age  EstimatedSalary  Prediction Prediction_Label  Purchase_Probability
+    Q1-A   30            87000           0    Not Purchased              0.000000
+    Q1-B   40                0           0    Not Purchased              0.285714
+    Q1-C   40           100000           1        Purchased              1.000000
+    Q1-D   50                0           1        Purchased              1.000000
+    Q2-A   18                0           0    Not Purchased              0.000000
+    Q2-B   22           600000           1        Purchased              1.000000
+    Q2-C   35          2500000           1        Purchased              1.000000
+    Q2-D   60        100000000           1        Purchased              1.000000
+
+Important limitation:
+The original salary range is 15,000-150,000. Salary=0 and very large salaries such as 2,500,000 or 100,000,000 are outside the observed training range. Predictions for such inputs are extrapolations and should be validated with real customer data before business use.
